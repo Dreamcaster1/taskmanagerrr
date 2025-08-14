@@ -1,0 +1,220 @@
+/* Верхняя панель */
+#menu-div {
+  background-color: #f5f8ff;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px; /* Расстояние между элементами */
+}
+
+/* Заголовок */
+#menu-div h2 {
+  color: #1f74d4;
+  margin: 0;
+  font-size: 20px;
+}
+
+#smaller-part-menu {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Кнопки */
+#smaller-part-menu button {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+  cursor: pointer;
+  font-size: 14px;
+  color: black;
+}
+
+#smaller-part-menu button:hover {
+  background-color: #e9efff;
+}
+
+#adding-event {
+  background-color: #1f74d4;
+  color: black;
+  border: none;
+}
+
+#adding-event:hover {
+  background-color: #155a9c;
+}
+
+/* Выпадающий список */
+#smaller-part-menu select {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#smaller-part-menu select:hover {
+  border-color: #1f74d4;
+}
+
+/* Таблица */
+.my-table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: #f9fbff;
+}
+
+.my-table th {
+  background-color: #f0f3fa;
+  color: #1f74d4;
+  text-align: center;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.my-table td {
+  text-align: center;
+  border: 1px solid #ddd;
+  height: 60px;
+  min-width: 100px;
+  cursor: pointer;
+}
+
+.my-table td:hover {
+  background-color: #eef3ff;
+}
+#new-window {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 25px 30px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+#new-window > div {
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+#event-name-div p,
+#participants-choice p#participants-p,
+#day-choice-div p,
+#time-choice-div p {
+  min-width: 120px;
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 0;
+}
+
+#event-name-input {
+  flex: 1 1 auto;
+  padding: 8px 12px;
+  border: 1.8px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+#event-name-input:focus {
+  outline: none;
+  border-color: #007BFF;
+  box-shadow: 0 0 6px #a3c9ff;
+}
+
+#participants-choice p:not(#participants-p) {
+  margin: 0 5px 0 0;
+  font-weight: normal;
+  font-size: 0.95rem;
+  user-select: none;
+}
+
+#participants-choice input[type="checkbox"] {
+  margin-right: 10px;
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+#day-choice-input,
+#time-choice-input {
+  flex: 1 1 auto;
+  padding: 7px 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1.8px solid #ccc;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+#day-choice-input:focus,
+#time-choice-input:focus {
+  outline: none;
+  border-color: #007BFF;
+  box-shadow: 0 0 6px #a3c9ff;
+}
+
+button {
+  padding: 10px 22px;
+  margin: 0 10px 0 0;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+button:first-of-type {
+  background-color: #007BFF;
+  color: white;
+}
+
+button:first-of-type:hover {
+  background-color: #0056b3;
+  box-shadow: 0 2px 10px rgba(0, 91, 187, 0.6);
+}
+
+button:last-of-type {
+  background-color: #ccc;
+  color: #444;
+}
+
+button:last-of-type:hover {
+  background-color: #aaa;
+}
+#buttons-div {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+#error-window {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: red;
+  opacity: 0.50;
+  height: 50px;
+}
+#error-text {
+  color: white;
+  margin-left: 10px;
+}
+#error-subdiv {
+  margin-left: 10px;
+  display: flex;
+  align-items: center;
+}
+#second-sub {
+  margin-right: 10px;
+}
